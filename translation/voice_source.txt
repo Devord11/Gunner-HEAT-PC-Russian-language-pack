@@ -1,0 +1,923 @@
+AP
+AP empty!
+AP loaded!
+AP!
+APC!
+ATGM
+ATGM!
+AZ!
+Aaahhh!
+Again, again, again, again, again!
+Ah fuck, I can't see shit!
+Ah fuck, the engine's dead!
+Ah fuck, the system's down!
+Ah fuck, they took out our track!
+Ah fuck, they've got us lined up!
+Ah fuck, we're tracked!
+Ah shit!
+Ah shit, he's hit!
+Ah shit, there's too much fucking dust!
+Ah shit, they took out our engine!
+Ah shit, they took out the track!
+Ahg, that's one of ours.
+Ahhh!
+Aim covered!
+All clear!
+Anti-tank!
+Armor!
+Armor.
+At the objective!
+Augh!
+Auugh!
+Aw shit, he's looking at us!
+Aw shit, look at those fuckers!
+Back blast area clear!
+Back blast area clear.
+Backblast area clear.
+Bail out!
+Battle carry HE!
+Battle carry HE.
+Battle carry HEAT!
+Battle carry HEAT.
+Battle carry sabot!
+Battle carry sabot.
+Battlecarry HE!
+Battlecarry HEAT!
+Battlecarry sabot!
+Battlesight range!
+Black 1
+Black 2
+Black 3
+Black 4
+Black 5
+Black 6
+Black on HEAT!
+Black on sabot!
+Blue 1
+Blue 2
+Blue 3
+Blue 4
+Blue on blue.
+C'mon c'mon c'mon c'mon!
+C'mon!
+C'mon! C'mon!
+C'mon, c'mon!
+Caliber .50 on the way!
+Caliber .50!
+Caliber .50.
+Can't fire!
+Can't identify!
+Can't see!
+Cannot identify!
+Cease fire!
+Cease fire! Blue on blue, blue on blue!
+Cease fire, blue on blue!
+Cease fire, cease fire, cease fire!
+Cease tracking out of action!
+Cease tracking out of action.
+Cease tracking!
+Cease tracking, out of action!
+Cease tracking, out of action.
+Cease tracking, target destroyed!
+Cease tracking, target destroyed.
+Cease tracking.
+Ceasing firing!
+Chopper!
+Clear back blast!
+Clear back blast.
+Come on come on!
+Come on.
+Complete!
+Contact PCs!
+Contact PCs.
+Contact tanks!
+Contact tanks.
+Contact troops!
+Contact troops.
+Contact!
+Contact.
+Crossing phase line California!
+Crossing phase line California.
+Crossing phase line Colorado!
+Crossing phase line Colorado.
+Crossing phase line Kansas!
+Crossing phase line Kansas.
+Crossing phase line Missouri!
+Crossing phase line Missouri.
+Crossing phase line Nevada!
+Crossing phase line Nevada.
+Crossing phase line Utah!
+Crossing phase line Utah.
+Damnit, that was one of ours!
+Degraded!
+Die you son of a bitch!
+Die, you son of a bitch!
+Direct front!
+Do it!
+Do not fire!
+Doubtful!
+Dragon!
+Dragon.
+Driver back!
+Driver moveout!
+Driver moveout.
+Driver moveup!
+Driver ready!
+Driver ready, tank in drive.
+Driver ready.
+Driver seek hulldown!
+Driver seek hulldown.
+Driver stop!
+Driver up!
+Driver up.
+Driver, back up back up back up!
+Driver, back up!
+Driver, back!
+Driver, back, back back!
+Driver, find me a hull down spot.
+Driver, find me a hull down!
+Driver, forward march!
+Driver, get me to a hull down now!
+Driver, get us the fuck out of here!
+Driver, go hull down!
+Driver, go hull-down!
+Driver, hull down!
+Driver, left!
+Driver, let's move out.
+Driver, move back!
+Driver, move out!
+Driver, move out.
+Driver, move up!
+Driver, retreat!
+Driver, right!
+Driver, seek a hull down now!
+Driver, seek hull down!
+Driver, seek hull down.
+Driver, stop!
+Driver, straight!
+East!
+East.
+Eight
+Eight hundred
+Eight o'clock!
+Eight thousand
+Eight-Zero
+Eleven o'clock!
+Empty.
+Enemy APC!
+Enemy Tank!
+Enemy anti-tank!
+Enemy chopper!
+Enemy tank!
+Enemy troops!
+Enemy truck!
+Engaged!
+Engaging!
+Engaging.
+Engine down!
+Engine is dead!
+Engine is down!
+Engine's dead!
+Engine's down!
+Engines dead.
+Engines down.
+Evacuate!
+Everybody get out, now!
+Everybody good?
+Everybody good?!
+Fall back!
+Fall back.
+Fallback!
+Far range!
+Faster!
+Fire HEAT!
+Fire and adjust!
+Fire at will!
+Fire for effect!
+Fire for effect.
+Fire mission!
+Fire mission.
+Fire on my command!
+Fire sabot!
+Fire when ready!
+Fire when told!
+Fire!
+Fire, fire HEAT!
+Fire, fire sabot!
+Fire, fire, fire!
+Fire, fire, fire, fire!
+Five
+Five hundred
+Five o'clock!
+Five thousand
+Five-Zero
+Four
+Four hundred
+Four o'clock!
+Four thousand
+Four-Zero
+Fuck it, launch a sabot at 'em.
+Fuck me!
+Fuck me, look at that!
+Fuck me, they got the engine!
+Fuck me.
+Fuck they got the engine.
+Fuck this shit!
+Fuck yeah!
+Fuck yes!
+Fuck you!
+Fuck you, motherfucker!
+Fuck!
+Fuck, he sees us!
+Fuck, it's down!
+Fuck, it's not fucking working!
+Fuck, it's not working!
+Fuck, jammed!
+Fuck, look at all those fuckers!
+Fuck, that just blew up all the dust in my sight!
+Fuck, the engine's down!
+Fuck, they got the engine!
+Fuck, they took out the track.
+Fuck, they tracked us!
+Fuck, this is fucked up!
+Fuck, we're on fire!
+Fuck, why won't he die?!
+Fuck, you just shot a friendly!
+Fuck, you just shot one of ours!
+Fuckin' die, you son of a bitch!
+Get out!
+Get out, get out, get out, get out!
+Get the TOW down! Get the TOW down!
+Get the TOW up! Get the TOW up!
+Get the fuck out!
+Get the next one!
+Give me a round!
+Give me a round.
+God damn!
+God damn.
+God damnit Driver, we just threw a fucking track!
+God damnit Loader, give me a round now!
+God damnit driver, our engine's down!
+God damnit, put one through the can and kill it!
+God damnit, the engine's fucking down!
+Good shootin'!
+Good shooting!
+Good!
+Got 'em, cease fire!
+Got you!
+Great, the engine's fucking dead!
+Green 1
+Green 2
+Green 3
+Green 4
+Grid!
+Grid.
+Gunner ready, HEAT indexed!
+Gunner ready, HEAT indexed.
+Gunner ready, sabot indexed!
+Gunner ready, sabot indexed.
+Gunner, HE, PC!
+Gunner, HE, PC.
+Gunner, HE, RPG team!
+Gunner, HE, anti-tank!
+Gunner, HE, anti-tank.
+Gunner, HE, chopper!
+Gunner, HE, chopper.
+Gunner, HE, tank!
+Gunner, HE, tank.
+Gunner, HE, troops!
+Gunner, HE, troops.
+Gunner, HE, truck!
+Gunner, HE, truck.
+Gunner, HEAT, AT!
+Gunner, HEAT, PC!
+Gunner, HEAT, RPG!
+Gunner, HEAT, anti-tank!
+Gunner, HEAT, chopper!
+Gunner, HEAT, tank!
+Gunner, HEAT, troops!
+Gunner, HEAT, truck!
+Gunner, HEP, PC!
+Gunner, HEP, PC.
+Gunner, HEP, RPG team!
+Gunner, HEP, anti-tank!
+Gunner, HEP, anti-tank.
+Gunner, HEP, chopper!
+Gunner, HEP, tank!
+Gunner, HEP, tank.
+Gunner, HEP, troops!
+Gunner, HEP, troops.
+Gunner, HEP, truck!
+Gunner, HEP, truck.
+Gunner, battlesight, AT!
+Gunner, battlesight, PC!
+Gunner, battlesight, RPG!
+Gunner, battlesight, anti-tank!
+Gunner, battlesight, tank!
+Gunner, battlesight, truck!
+Gunner, beehive, RPG team!
+Gunner, beehive, RPG team.
+Gunner, beehive, anti-tank!
+Gunner, beehive, anti-tank.
+Gunner, beehive, troops!
+Gunner, beehive, troops.
+Gunner, beehive, truck!
+Gunner, beehive, truck.
+Gunner, can, anti-tank!
+Gunner, can, anti-tank.
+Gunner, can, troops!
+Gunner, can, troops.
+Gunner, can, truck!
+Gunner, can, truck.
+Gunner, cannister, RPG team!
+Gunner, cannister, RPG team.
+Gunner, cannister, anti-tank!
+Gunner, cannister, anti-tank.
+Gunner, cannister, troops!
+Gunner, cannister, troops.
+Gunner, cannister, truck!
+Gunner, coax, AT!
+Gunner, coax, RPG!
+Gunner, coax, anti-tank!
+Gunner, coax, troops!
+Gunner, coax, truck!
+Gunner, missile, PC!
+Gunner, missile, PC.
+Gunner, missile, anti-tank!
+Gunner, missile, anti-tank.
+Gunner, missile, chopper!
+Gunner, missile, chopper.
+Gunner, missile, tank!
+Gunner, missile, tank.
+Gunner, missile, troops!
+Gunner, missile, troops.
+Gunner, missile, truck!
+Gunner, missile, truck.
+Gunner, reengage!
+Gunner, sabot, PC!
+Gunner, sabot, RPG!
+Gunner, sabot, anti-tank!
+Gunner, sabot, chopper!
+Gunner, sabot, tank!
+Gunner, sabot, troops!
+Gunner, sabot, truck!
+HE
+HE empty!
+HE loaded!
+HE!
+HE-F loaded!
+HE-FRAG empty!
+HE-FRAG!
+HEAT empty!
+HEAT loaded!
+HEAT up!
+HEAT!
+HEAT, up!
+Haha, nice one!
+Haha, yea!
+He sees us!
+He's got us lined up!
+He's history!
+He's history.
+He's hit!
+He's looking at us!
+Heat
+Hey, it's jammed!
+Hit 'em now!
+Hit him now!
+Hit him! Hit him now!
+Hit!
+Holy shit!
+Holy shit, did you fucking see that?!
+Holy shit, they've got us lined up!
+Holy shit.
+Hurry up!
+I can't get the gun on target!
+I can't see a fucking thing!
+I can't see shit!
+I can't see shit.
+I can't track it!
+I dont see it!
+I got a stoppage!
+I lost the shot!
+I'm good, I'm up!
+I'm lasing!
+I'm ok!
+I'm okay!
+I'm okay.
+I'm up!
+IFV!
+Identified APC!
+Identified AT vehicle!
+Identified ATGM infantry!
+Identified ATGM vehicle!
+Identified ATGM!
+Identified IFV!
+Identified PC!
+Identified RPG!
+Identified anti-tank!
+Identified chopper!
+Identified helicopter!
+Identified infantry!
+Identified tank!
+Identified troops!
+Identified truck!
+Identified!
+Identified, PC!
+Identified, anti-tank!
+Identified, chopper!
+Identified, tank!
+Identified, troops!
+Identified, truck!
+Is everybody good?!
+Is everyone good?!
+It's all fucked up!
+It's all fucked!
+It's all fucked.
+It's jammed!
+It's not fuckin' working!
+It's not fucking working!
+It's obstructed!
+It's one of ours, shit.
+It's ours!
+It's stopped!
+Jesus!
+Jesus.
+KE is empty!
+KE!
+Kill him!
+Kill that fucker!
+Lasing!
+Lasing.
+Last
+Last AP loaded!
+Last HE loaded!
+Last HE-FRAG loaded!
+Last HEAT loaded!
+Last HEAT!
+Last sabot!
+Left 2!
+Left 3!
+Left, left, left, left, left!
+Left-1!
+Left-10!
+Left-4!
+Left-5!
+Left-6!
+Left-7!
+Left-8!
+Left-9!
+Let's go!
+Loaded!
+Loader complete!
+Loader completed!
+Loader ready, HEAT loaded!
+Loader ready, sabot loaded!
+Loader, 240, troops!
+Loader, 240, truck!
+Loader, where's my God-damned round?!
+Look at all those fuckers!
+Look at all those fuckers.
+Look at those fuckers!
+Lost it!
+Lost!
+Lost.
+Low on HEAT!
+Low on sabot!
+Lower TOW!
+Lower TOW.
+Lower the TOW!
+Lower the TOW! Lower the TOW!
+Lower the TOW.
+MG
+MG empty!
+MG loaded!
+MG!
+MZ
+MZ!
+Malfunction!
+Master blaster on the way!
+Misfire!
+Miss!
+Missile
+My position!
+My position.
+New target!
+Next target!
+Next target, next target!
+Nice one!
+Nice one.
+Nice!
+Nine
+Nine hundred
+Nine o'clock!
+Nine thousand
+Nine-Zero
+No angle!
+No fire angle!
+North!
+North.
+Northeast!
+Northeast.
+Northwest!
+Northwest.
+Not recognized!
+OP-1
+OP-2
+OP-3
+OP-4
+OP-5
+Obscuration!
+Obscuration.
+Obstructed!
+Oh fuck!
+Oh fuck, he is history!
+Oh fuck, he's looking at us!
+Oh fuck, jesus.
+Oh it is fucked up!
+Oh shit oh shit, it's jammed!
+Oh shit!
+Oh shit, that was one of ours!
+Oh shit, we're on fire!
+Oh shit.
+Oh yeah!
+Oh yeah, nice shot!
+Oh, fuck me!
+Oh, he's history.
+Ohh, fuck yeah!
+On fire!
+On the move!
+On the way!
+On!
+One
+One hundred
+One o'clock!
+One thousand
+One-Zero
+Open your eyes, short!
+Out!
+Out.
+Outlaw!
+Outlaw.
+Over
+Over!
+Over.
+Owww!!
+PCs!
+PCs.
+REDCON-1!
+Raise TOW!
+Raise TOW.
+Raise the TOW!
+Raise the TOW! Raise the TOW!
+Raise the TOW.
+Range!
+Range.
+Re-lase!
+Re-lase, damnit!
+Ready!
+Red 1
+Red 2
+Red 3
+Red 4
+Reengage!
+Reengaging!
+Request air support!
+Request air support.
+Request fire mission!
+Request fire mission.
+Right 2!
+Right 3!
+Right!
+Right, right, right! Traverse right!
+Right-1!
+Right-10!
+Right-4!
+Right-5!
+Right-6!
+Right-7!
+Right-8!
+Right-9!
+Sabot up!
+Sabot, up!
+Same target!
+Seven
+Seven hundred
+Seven o'clock!
+Seven thousand
+Seven-Zero
+Shit!
+Shit, he sees us!
+Shit, target lost!
+Shoot 'em again!
+Shoot him!
+Shoot!
+Short stop!
+Short!
+Six
+Six hundred
+Six o'clock!
+Six thousand
+Six-Zero
+Slower!
+South!
+South.
+Southeast!
+Southeast.
+Southwest!
+Southwest.
+Squad, missile, PC!
+Squad, missile, PC.
+Squad, missile, anti-tank!
+Squad, missile, anti-tank.
+Squad, missile, chopper!
+Squad, missile, chopper.
+Squad, missile, tank!
+Squad, missile, tank.
+Squad, missile, troops!
+Squad, missile, troops.
+Squad, missile, truck!
+Squad, missile, truck.
+Steady!
+Steady.
+Stop!
+Stoppage!
+Straight ahead!
+System's down!
+Systems down.
+TC complete!
+TC ready!
+TC ready, REDCON-1.
+TC ready. We're REDCON-1.
+TC up, REDCON-1.
+TC up. We're REDCON-1.
+TOW down!
+TOW down.
+TOW up!
+TOW up.
+Taking casualties!
+Taking fire!
+Tank in drive!
+Tank in drive.
+Tank!
+Tanks!
+Tanks.
+Target cease fire!
+Target eliminated!
+Target identified!
+Target lost!
+Target obscured!
+Target reengage!
+Target!
+Target's destroyed!
+Target, cease fire!
+Target, reengage!
+Targets destroyed!
+Targets destroyed.
+Ten o'clock!
+Ten thousand
+That's a good shot!
+That's a hit!
+That's one of ours!
+That's one of ours, shit.
+That's one of ours.
+That's the last sabot!
+They got the engine!
+They got the engine.
+They got the fuckin' engine!
+They got us lined up!
+They took out the track!
+They took out the track.
+They tracked us!
+They're engaging us!
+They've got us lined up!
+They've got us lined up.
+This is Black 1!
+This is Black 1.
+This is Black 2!
+This is Black 2.
+This is Black 3!
+This is Black 3.
+This is Black 4!
+This is Black 4.
+This is Black 5!
+This is Black 5.
+This is Black 6!
+This is Black 6.
+This is Blue 1!
+This is Blue 1.
+This is Blue 2!
+This is Blue 2.
+This is Blue 3!
+This is Blue 3.
+This is Blue 4!
+This is Blue 4.
+This is Green 1!
+This is Green 1.
+This is Green 2!
+This is Green 2.
+This is Green 3!
+This is Green 3.
+This is Green 4!
+This is Green 4.
+This is Red 1!
+This is Red 1.
+This is Red 2!
+This is Red 2.
+This is Red 3!
+This is Red 3.
+This is Red 4!
+This is Red 4.
+This is White 1!
+This is White 1.
+This is White 2!
+This is White 2.
+This is White 3!
+This is White 3.
+This is White 4!
+This is White 4.
+This is black 1!
+This is black 1.
+This is black 2!
+This is black 2.
+This is black 3!
+This is black 3.
+This is black 4!
+This is black 4.
+This is blue 1!
+This is blue 1.
+This is blue 2!
+This is blue 2.
+This is blue 3!
+This is blue 3.
+This is blue 4!
+This is blue 4.
+This is green 1!
+This is green 1.
+This is green 2!
+This is green 2.
+This is green 3!
+This is green 3.
+This is green 4!
+This is green 4.
+This is red 1!
+This is red 1.
+This is red 2!
+This is red 2.
+This is red 3!
+This is red 3.
+This is red 4!
+This is red 4.
+This is white 1!
+This is white 1.
+This is white 2!
+This is white 2.
+This is white 3!
+This is white 3.
+This is white 4!
+This is white 4.
+Three
+Three hundred
+Three o'clock!
+Three thousand
+Three-Zero
+To the left!
+To the right!
+Too much fuckin' dust!
+Too much fuckin' dust.
+Too much fucking dust!
+Track down!
+Tracking!
+Tracking.
+Traverse left!
+Traverse right!
+Traverse towards me!
+Troops!
+Troops.
+Truck!
+Twelve o'clock ahead!
+Twelve o'clock!
+Two
+Two hundred
+Two o'clock!
+Two thousand
+Two-Zero
+Uhg, it's one of ours.
+Unable to track!
+Under fire!
+Up!
+Vehicles!
+Vehicles.
+WOOOOO.
+Watch what you're targeting.
+Watch your fire!
+Watch your fire.
+Way to go, good shot!
+We have some casualties.
+We're at the objective!
+We're at the objective.
+We're clear!
+We're clear.
+We're engaged!
+We're engaged.
+We're engaging.
+We're falling back!
+We're falling back.
+We're low on HEAT!
+We're low on sabot!
+We're on fire!
+We're on the objective!
+We're pulling back!
+We're pulling back.
+We're seen!
+We're taking casualties!
+We're taking casualties.
+We're tracked!
+We're tracked.
+We've taken some casualties!
+We've taken some casualties.
+Weapons free!
+Weapons free.
+Weapons hold!
+Weapons hold.
+Weapons tied!
+Weapons tight!
+Weapons tight.
+West!
+West.
+Where the hell are they? I don't see anything!
+Where'd it go?!
+Where's my round.
+Where's my round?
+Where's my round?!
+Where?!
+Whiskey
+Whiskey!
+Whiskey.
+White 1
+White 2
+White 3
+White 4
+Why the fuck won't he die?!
+Why won't he die?!
+Why won't you die, you son of a bitch?!
+Why wont he die?
+Wooo!
+Woooo!
+Woooooo!
+Yea!
+Yea, I'm good!
+Yea, I'm okay!
+Yeah!
+Yeah, fuck yeah!
+You fuckin' seeing that shit?!
+You see that shit?
+You see that shit?!
+You seeing that shit?!
+Zero
+anti tank vehicle!
+anti tank!
+at 10
+at 15
+at 20
+at 25
+at 30
+at 35
+at 40
+at 45
+at 5
+at 50
+at 55
+at 60
+eight
+eight hundred
+eight thousand
+five
+five hundred
+five thousand
+four
+four hundred
+four thousand
+helicopter!
+infantry!
+nine
+nine hundred
+nine thousand
+one
+one hundred
+one thousand
+seven
+seven hundred
+seven thousand
+six
+six hundred
+six thousand
+tank!
+three
+three hundred
+three thousand
+truck!
+two
+two hundred
+two thousand
+zero

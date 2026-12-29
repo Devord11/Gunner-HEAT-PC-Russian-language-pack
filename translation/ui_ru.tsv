@@ -1,0 +1,210 @@
+Play	Играть
+Continue	Продолжить
+Settings	Настройки
+Options	Опции
+Quit	Выход
+Exit	Выход
+Back	Назад
+Apply	Применить
+Cancel	Отмена
+Close	Закрыть
+Start	Начать
+Load	Загрузить
+Save	Сохранить
+New	Новое
+Select	Выбрать
+Selected	Выбрано
+None	Нет
+Normal	Обычный
+Customize	Настроить
+CUSTOMIZE MISSION	НАСТРОИТЬ МИССИЮ
+Campaign	Кампания
+Instant Action	Быстрый бой
+Tutorials	Обучение
+Training Range	Учебный полигон
+Gunnery Guides	Руководства по стрельбе
+How To Play	Как играть
+Help	Справка
+Help & Support	Справка и поддержка
+Credits	Титры
+Difficulty	Сложность
+Briefing	Брифинг
+Mission Name	Название миссии
+Mission Title	Название миссии
+Mission Results	Результаты миссии
+New Mission:	Новая миссия:
+Create New Save...	Создать новое сохранение...
+Filename to save game under...	Имя файла для сохранения...
+Campaign Name:	Название кампании:
+Campaign finished	Кампания завершена
+Campaign Mode is a Work in Progress	Режим кампании в разработке
+Campaign is currently only available in the full game.	Кампания пока доступна только в полной версии игры.
+Note: Campaigns are not final. All items and gameplay subject to change.	Примечание: кампании не окончательные. Все элементы и игровой процесс могут измениться.
+Select Theater and Faction	Выберите театр и фракцию
+Select a faction using the buttons above.	Выберите фракцию кнопками выше.
+Theater: Fulda Gap - 1985	Театр: Фульдский коридор — 1985
+FACTION:	ФРАКЦИЯ:
+OPTIONS:	ОПЦИИ:
+Settings:	Настройки:
+Friendly Team	Союзная команда
+Enemy Team	Команда противника
+Generating Missions...	Генерация миссий...
+Generate Missions	Сгенерировать миссии
+Change Vehicle	Сменить машину
+Pause	Пауза
+End Mission	Завершить миссию
+AAR Mode / End Mission	Режим разбора / завершить миссию
+Start AAR	Запустить разбор
+Mission Config Panel	Панель настройки миссии
+Team Config Panel	Панель настройки команды
+Ammo Settings Panel	Панель настройки боеприпасов
+Infantry Settings Panel	Панель настройки пехоты
+Unit Settings Panel	Панель настройки подразделений
+Weather Settings Panel	Панель настройки погоды
+Season Settings Panel	Панель настройки сезона
+Season	Сезон
+Weather	Погода
+Time Scale +	Масштаб времени +
+Time Scale -	Масштаб времени −
+Increase Time Scale	Увеличить масштаб времени
+Decrease Time Scale	Уменьшить масштаб времени
+Camera Controls	Управление камерой
+Vehicle Controls	Управление машиной
+UI Controls	Управление интерфейсом
+General Controls	Общее управление
+Controls	Управление
+Control Mapping	Назначение клавиш
+Adjust Controls	Настроить управление
+Input Options	Настройки ввода
+Game Options	Настройки игры
+Graphics Options	Настройки графики
+Graphics	Графика
+Display	Дисплей
+Resolution	Разрешение
+Windowed	В окне
+Fullscreen	Полный экран
+VSync	Вертикальная синхронизация
+FPS Cap	Ограничение FPS
+Shadows	Тени
+Effects	Эффекты
+Visual Effects	Визуальные эффекты
+Terrain	Ландшафт
+Vegetation	Растительность
+Bloom	Свечение
+Motion Blur	Размытие в движении
+Sensitivity	Чувствительность
+Invert	Инвертировать
+Invert Y Axis	Инвертировать ось Y
+Mute All Audio	Выключить весь звук
+Mute Audio	Выключить звук
+Music	Музыка
+Volume	Громкость
+Crew Volume	Громкость экипажа
+Engine Volume	Громкость двигателя
+Hull Volume	Громкость корпуса
+Turret Volume	Громкость башни
+Show Crew Subtitles	Показывать субтитры экипажа
+Show In-Game Tips	Показывать подсказки в игре
+Show Instant Damage Feedback	Показывать урон сразу
+Reset to Defaults	Сбросить по умолчанию
+Reset Camera	Сбросить камеру
+Send Anonymous Analytics	Отправлять анонимную аналитику
+Feedback welcome!	Ждём ваших отзывов!
+Wishlist on steam!	Добавьте в желаемое в Steam!
+We appreciate all feedback!	Мы ценим любые отзывы!
+There are no changes to display here.	Здесь нечего отображать.
+Training	Обучение
+Map	Карта
+Map Data Unavailable	Данные карты недоступны
+Mission Briefing Unavailable	Брифинг миссии недоступен
+Mission Data Unavailable	Данные миссии недоступны
+Mission briefing data unavailable.	Данные брифинга миссии недоступны.
+Zoom	Масштаб
+Free Cam	Свободная камера
+Cheat options	Читы
+Camera	Камера
+Version	Версия
+MIssion Design	Дизайн миссий
+MISSION DESIGN	ДИЗАЙН МИССИЙ
+Unit AI	ИИ подразделений
+AI Accuracy	Точность ИИ
+AI Can Select Ammo	ИИ выбирает боеприпасы
+Invert Aim Control (Palm Switch)	Инвертировать управление прицелом
+Invert Palm	Инвертировать ладонь
+Players:	Игроки:
+status:	статус:
+time:	время:
+Assign Controller	Назначить контроллер
+Assigned Controllers:	Назначенные контроллеры:
+Controller:	Контроллер:
+Calibrate	Калибровать
+Are you sure?	Вы уверены?
+All ammunition depleted	Все боеприпасы израсходованы
+All crew incapacitated	Весь экипаж выведен из строя
+Autoloader damaged	Автомат заряжания повреждён
+Bail Out/Confirm	Покинуть машину / подтвердить
+Clear Plan/Confirm	Очистить план / подтвердить
+Commander incapacitated	Командир выведен из строя
+Driver incapacitated	Водитель выведен из строя
+Gunner incapacitated	Наводчик выведен из строя
+Loader incapacitated	Заряжающий выведен из строя
+Continue Movement	Продолжить движение
+Deploy	Развернуть
+Deploy Infantry	Высадить пехоту
+Deploy Smoke Grenades	Выпустить дымовые гранаты
+HUD: OFF	HUD: ВЫКЛ
+HUD: ON	HUD: ВКЛ
+MISSION COMPLETE: SECTOR SECURED	МИССИЯ ВЫПОЛНЕНА: СЕКТОР ЗАЩИЩЁН
+MISSION FAILED: FRIENDLY FORCES ELIMINATED	МИССИЯ ПРОВАЛЕНА: СОЮЗНЫЕ СИЛЫ УНИЧТОЖЕНЫ
+BREECH EMPTY	ЗАТВОР ПУСТ
+GUIDING MISSILE...	НАВЕДЕНИЕ РАКЕТЫ...
+RELOADING...	ПЕРЕЗАРЯДКА...
+RESTOCKING...	ПОПОЛНЕНИЕ БК...
+Loading...	Загрузка...
+QUIT TO DESKTOP	ВЫЙТИ НА РАБОЧИЙ СТОЛ
+Return To Vehicle	Вернуться к машине
+Returning to menu...	Возврат в меню...
+Gunner	Наводчик
+Loader	Заряжающий
+Commander	Командир
+Driver	Водитель
+Crew	Экипаж
+Infantry	Пехота
+Artillery	Артиллерия
+Anti Air	ПВО
+Anti Tank	ПТ
+Arcade	Аркада
+Missile Reloading:	Перезарядка ракеты:
+Target destroyed	Цель уничтожена
+Destroyed	Уничтожено
+GHPC Data Analytics Disclaimer	Дисклеймер об аналитике данных GHPC
+<size=22>Updated December 1, 2026</size>	<size=22>Обновлено 1 декабря 2026 г.</size>
+OPT IN	СОГЛАСИТЬСЯ
+OPT OUT	ОТКАЗАТЬСЯ
+RESET DATA	СБРОСИТЬ ДАННЫЕ
+Status: {0}	Статус: {0}
+Opted In	Согласие дано
+Opted Out	Согласие отозвано
+Opt out	Отказаться
+<i>Gunner, HEAT, PC!</i> (GHPC) utilizes Unity's Cloud Analytics platform (the Service) to aggregate anonymized data at certain gameplay moments while the game is in active development. This information can assist the development team with real-time release feedback and more granular troubleshooting information for in-game issues. Ultimately, this helps us understand how players experience the game so we can tune and improve it more effectively. By default, you are opted out of this data collection.	<i>Gunner, HEAT, PC!</i> (GHPC) использует облачную платформу Unity Cloud Analytics (Сервис) для сбора обезличенных данных в определённые игровые моменты, пока игра находится в активной разработке. Эта информация помогает команде разработчиков получать обратную связь в реальном времени и более подробные сведения для устранения проблем в игре. В конечном итоге это помогает нам понять, как игроки проходят игру, чтобы более эффективно её настраивать и улучшать. По умолчанию вы отказываетесь от такого сбора данных.
+The Service collects several points of metadata from a user's application for any usage of the Service. Radian Simulations LLC and GHPC do not use, ask for, or require any of the associated metadata collected via the Service, and only utilize game-specific analytics events. Please review <color=#00B04D><u><link="{PRIVACY}">Unity's privacy policy</link></u></color> for more information on their data analytics collection platform.	Сервис собирает ряд метаданных из пользовательского приложения при любом использовании Сервиса. Radian Simulations LLC и GHPC не используют, не запрашивают и не требуют каких-либо связанных метаданных, собираемых через Сервис, и используют только игровые события аналитики. Ознакомьтесь с <color=#00B04D><u><link="{PRIVACY}">политикой конфиденциальности Unity</link></u></color>, чтобы получить больше информации об их платформе сбора аналитики.
+Before continuing, please opt in or out of participating in this data collection. You may change your selection at any time through the in-game Settings menu. If you wish to remove your data from Unity's platform for this current game installation as well as opt out of data collection, you can use the "Reset Data" button provided. Thank you for your consideration and for playing GHPC!	Прежде чем продолжить, выберите, участвовать ли в этом сборе данных. Вы можете изменить свой выбор в любой момент в меню «Настройки» в игре. Если вы хотите удалить свои данные из платформы Unity для данной установки игры и отказаться от сбора данных, воспользуйтесь кнопкой «Сбросить данные». Благодарим за внимание и за игру в GHPC!
+<size=22>Updated December 1, 2026</size>\n<size=12> </size>\n<i>Gunner, HEAT, PC!</i> (GHPC) utilizes Unity's Cloud Analytics platform (the Service) to aggregate anonymized data at certain gameplay moments while the game is in active development. This information can assist the development team with real-time release feedback and more granular troubleshooting information for in-game issues. Ultimately, this helps us understand how players experience the game so we can tune and improve it more effectively. By default, you are opted out of this data collection.\n\nThe Service collects several points of metadata from a user's application for any usage of the Service. Radian Simulations LLC and GHPC do not use, ask for, or require any of the associated metadata collected via the Service, and only utilize game-specific analytics events. Please review <color=#00B04D><u><link="{PRIVACY}">Unity's privacy policy</link></u></color> for more information on their data analytics collection platform.\n\nBefore continuing, please opt in or out of participating in this data collection. You may change your selection at any time through the in-game Settings menu. If you wish to remove your data from Unity's platform for this current game installation as well as opt out of data collection, you can use the "Reset Data" button provided. Thank you for your consideration and for playing GHPC!	<size=22>Обновлено 1 декабря 2026 г.</size>\n<size=12> </size>\n<i>Gunner, HEAT, PC!</i> (GHPC) использует облачную платформу Unity Cloud Analytics (Сервис) для сбора обезличенных данных в определённые игровые моменты, пока игра находится в активной разработке. Эта информация помогает команде разработчиков получать обратную связь в реальном времени и более подробные сведения для устранения проблем в игре. В конечном итоге это помогает нам понять, как игроки проходят игру, чтобы более эффективно её настраивать и улучшать. По умолчанию вы отказываетесь от такого сбора данных.\n\nСервис собирает ряд метаданных из пользовательского приложения при любом использовании Сервиса. Radian Simulations LLC и GHPC не используют, не запрашивают и не требуют каких-либо связанных метаданных, собираемых через Сервис, и используют только игровые события аналитики. Ознакомьтесь с <color=#00B04D><u><link="{PRIVACY}">политикой конфиденциальности Unity</link></u></color>, чтобы получить больше информации об их платформе сбора аналитики.\n\nПрежде чем продолжить, выберите, участвовать ли в этом сборе данных. Вы можете изменить свой выбор в любой момент в меню «Настройки» в игре. Если вы хотите удалить свои данные из платформы Unity для данной установки игры и отказаться от сбора данных, воспользуйтесь кнопкой «Сбросить данные». Благодарим за внимание и за игру в GHPC!
+Status: Opted Out	Статус: Согласие отозвано
+Status: Opted In	Статус: Согласие дано
+STATUS: OPTED OUT	СТАТУС: СОГЛАСИЕ ОТОЗВАНО
+STATUS: OPTED IN	СТАТУС: СОГЛАСИЕ ДАНО
+Thank you for supporting the GHPC project! Please note that all aspects of this demo are subject to change during future development.\nFeedback welcome!	Спасибо за поддержку проекта GHPC! Обратите внимание, что все элементы этой демоверсии могут измениться в ходе дальнейшей разработки.\nЖдём ваших отзывов!
+CHANGELOG	СПИСОК ИЗМЕНЕНИЙ
+DATA POLICY	ПОЛИТИКА ДАННЫХ
+STEAM EARLY ACCESS	РАННИЙ ДОСТУП STEAM
+Gunner, HEAT, PC!\n-- Change Log --	Gunner, HEAT, PC!\n-- Список изменений --
+The fundamentals of playing <b><i>Gunner, HEAT, PC!</i></b>	Основы игры в <b><i>Gunner, HEAT, PC!</i></b>
+Thank you for supporting the GHPC project!	Спасибо за поддержку проекта GHPC!
+Please note that the game is a work in progress and all aspects are subject to change during future development.	Обратите внимание, что игра находится в разработке, и все элементы могут измениться в ходе дальнейшего развития.
+Steam Early Access	Ранний доступ Steam
+STEAM EARLY ACCESS	РАННИЙ ДОСТУП STEAM
+Thank you for supporting the GHPC project!\nPlease note that the game is a work in progress and all aspects are subject to change during future development.	Спасибо за поддержку проекта GHPC!\nОбратите внимание, что игра находится в разработке, и все элементы могут измениться в ходе дальнейшего развития.
+Thank you for supporting the GHPC project! 	Спасибо за поддержку проекта GHPC! 
+Thank you for supporting the GHPC project!\n	Спасибо за поддержку проекта GHPC!\n
+Thank you for supporting the GHPC project! \nPlease note that the game is a work in progress and all aspects are subject to change during future development.	Спасибо за поддержку проекта GHPC! \nОбратите внимание, что игра находится в разработке, и все элементы могут измениться в ходе дальнейшего развития.
