@@ -149,6 +149,54 @@ def load_tsv(path: Path):
     return pairs
 
 
+LINE_SPLIT_RE = re.compile(r"\r\n|\n")
+
+
+def derive_line_translations(pairs):
+    """Собирает построчные переводы из многострочных блоков.
+
+    Игра сама склеивает динамические блоки (HUD, разбор выстрела, отчёт о
+    повреждениях) из строк, поэтому таких комбинаций в main.txt бесконечно
+    много. XUnity-сплиттер режет неизвестный блок на строки, а здесь мы
+    получаем словарь для перевода каждой строки по отдельности.
+    """
+    counts = {}
+    for en, ru in pairs:
+        if "\n" not in en and "\r" not in en:
+            continue
+        en_lines = LINE_SPLIT_RE.split(en)
+        ru_lines = LINE_SPLIT_RE.split(ru)
+        if len(en_lines) != len(ru_lines):
+            continue
+        for a, b in zip(en_lines, ru_lines):
+            if not a or not b:
+                continue
+            variants = counts.setdefault(a, {})
+            variants[b] = variants.get(b, 0) + 1
+
+    result = {}
+    for en, variants in counts.items():
+        result[en] = max(variants.items(), key=lambda kv: kv[1])[0]
+
+    # Отдельные названия боеприпасов и техники для строк вида
+    # «3BM32 APFSDS-T (0 + 13)», «Ammo: ...», «Next: ...».
+    extra = {}
+    for en, ru in list(result.items()) + list(pairs):
+        for prefix_en, prefix_ru in (("Ammo: ", "Боеприпас: "), ("Next: ", "Далее: ")):
+            if en.startswith(prefix_en) and ru.startswith(prefix_ru):
+                src = en[len(prefix_en):]
+                dst = ru[len(prefix_ru):]
+                if src and dst:
+                    extra.setdefault(src, dst)
+        m_en = re.fullmatch(r"(.+?) \((\d+) \+ (\d+)\)", en)
+        m_ru = re.fullmatch(r"(.+?) \((\d+) \+ (\d+)\)", ru)
+        if m_en and m_ru:
+            extra.setdefault(m_en.group(1), m_ru.group(1))
+    for en, ru in extra.items():
+        result.setdefault(en, ru)
+    return result
+
+
 def main():
     explicit = {}
     for f in sorted(TR.glob("*_ru*.tsv")):
@@ -184,6 +232,9 @@ def main():
         for en, ru in load_tsv(ui_path):
             ui[en] = ru
 
+    # 2b) построчные переводы для динамических многострочных блоков
+    derived = derive_line_translations(list(voice.items()) + list(ui.items()))
+
     # 3) защита: русский текст не должен переводить сам себя
     lines = []
     seen = set()
@@ -208,17 +259,43 @@ def main():
             seen.add(key)
             lines.append(f"{escape(key)}={escape(key)}")
 
-    # 4) простые регулярные правила для динамических строк HUD
+    # 3c) построчные переводы: только для строк, которых ещё нет в явных словарях
+    for en, ru in derived.items():
+        if not en or not ru or en in seen:
+            continue
+        seen.add(en)
+        lines.append(f"{escape(en)}={escape(ru)}")
+
+    # 4) регулярные правила для динамических строк HUD и разбора выстрела.
+    # Важно: список просматривается с конца, поэтому специфичные правила
+    # должны идти позже общих.
     regex_rules = [
-        (r"^Ammo: (.+)$", "БК: $1"),
         (r"^Distance: (.+)$", "Дистанция: $1"),
+        (r"^Distance: ([\d\s\u00a0.,]+)m$", "Дистанция: $1 м"),
         (r"^Time: (.+)$", "Время: $1"),
-        (r"^Shooter: (.+)$", "Стрелок: $1"),
-        (r"^Next: (.+)$", "Далее: $1"),
+        (r"^Time: (\d+)h:(\d+)m:(\d+)s:(\d+)ms$", "Время: $1ч:$2м:$3с:$4мс"),
         (r"^HDG: (.+)$", "КУРС: $1"),
+        (r"^Shot (\d+) of (\d+):$", "Выстрел $1 из $2:"),
+        (r"^([\d\s\u00a0.,]+) meters$", "$1 метров"),
     ]
     for pat, rep in regex_rules:
         lines.append(f"r:{escape(pat)}={escape(rep)}")
+
+    # 5) сплиттеры: режут многострочный блок на строки (с сохранением
+    # переводов строк) и разбирают строки с динамическими значениями.
+    # Благодаря этому Google не получает склеенные блоки и не вставляет
+    # лишние пустые строки, а каждая строка переводится по словарю.
+    splitter_rules = [
+        (r"^(?<line>[^\r\n]*)(?<sep_i>\r\n|\n|\r)(?<rest>[\s\S]*)$", "${line}${sep_i}${rest}"),
+        (r"^(?<name>.+?) \((?<ready_i>\d+) \+ (?<reserve_i>\d+)\)$", "${name} (${ready_i} + ${reserve_i})"),
+        (r"^(?<name>.+?) \(PLAYER\)$", "${name} (ИГРОК)"),
+        (r"^Shooter: (?<name>.+)$", "Стрелок: ${name}"),
+        (r"^Target: (?<name>.+)$", "Цель: ${name}"),
+        (r"^Ammo: (?<name>.+)$", "Боеприпас: ${name}"),
+        (r"^Next: (?<name>.+)$", "Далее: ${name}"),
+    ]
+    for pat, rep in splitter_rules:
+        lines.append(f"sr:{escape(pat)}={escape(rep)}")
 
     OUT.write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"Готово: {OUT} — {len(lines)} строк (UI: {len(ui)}, реплики: {len(voice)})")
