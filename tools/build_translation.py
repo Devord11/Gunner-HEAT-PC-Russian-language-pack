@@ -277,6 +277,13 @@ def main():
         (r"^HDG: (.+)$", "КУРС: $1"),
         (r"^Shot (\d+) of (\d+):$", "Выстрел $1 из $2:"),
         (r"^([\d\s\u00a0.,]+) meters$", "$1 метров"),
+        (r"^([\d\s\u00a0.,]+)m$", "$1 м"),
+        (r"^([\d\s\u00a0.,]+)km$", "$1 км"),
+        (r"^(-?[\d.,]+) km/h - Gear (-?\d+)$", "$1 км/ч — передача $2"),
+        (r"^Completed in (\d+)h:(\d+)m:(\d+)s$", "Завершено за $1ч:$2м:$3с"),
+        (r"^Engine damaged \((\d+)%\)$", "Двигатель повреждён ($1%)"),
+        (r"^Transmission damaged \((\d+)%\)$", "Трансмиссия повреждена ($1%)"),
+        (r"^(\d+)kmh$", "$1 км/ч"),
     ]
     for pat, rep in regex_rules:
         lines.append(f"r:{escape(pat)}={escape(rep)}")
@@ -293,6 +300,9 @@ def main():
         (r"^Target: (?<name>.+)$", "Цель: ${name}"),
         (r"^Ammo: (?<name>.+)$", "Боеприпас: ${name}"),
         (r"^Next: (?<name>.+)$", "Далее: ${name}"),
+        (r"^Moving (?<ammo>.+?) from wet rack storage to ammo carousel \((?<sec_i>\d+) seconds?\)$", "Перенос ${ammo} из мокрой укладки в карусель боеукладки (${sec_i} сек.)"),
+        (r"^\[Finishing\] Moving (?<ammo>.+?) from wet rack storage to ammo carousel \((?<sec_i>\d+) seconds?\)$", "[Завершение] Перенос ${ammo} из мокрой укладки в карусель боеукладки (${sec_i} сек.)"),
+        (r"^Moving (?<ammo>.+?) from left hull rack to ready rack \((?<sec_i>\d+) seconds?\)$", "Перенос ${ammo} из левой укладки корпуса в готовую укладку (${sec_i} сек.)"),
     ]
     for pat, rep in splitter_rules:
         lines.append(f"sr:{escape(pat)}={escape(rep)}")
