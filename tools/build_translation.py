@@ -303,6 +303,8 @@ def main():
         (r"^Moving (?<ammo>.+?) from wet rack storage to ammo carousel \((?<sec_i>\d+) seconds?\)$", "Перенос ${ammo} из мокрой укладки в карусель боеукладки (${sec_i} сек.)"),
         (r"^\[Finishing\] Moving (?<ammo>.+?) from wet rack storage to ammo carousel \((?<sec_i>\d+) seconds?\)$", "[Завершение] Перенос ${ammo} из мокрой укладки в карусель боеукладки (${sec_i} сек.)"),
         (r"^Moving (?<ammo>.+?) from left hull rack to ready rack \((?<sec_i>\d+) seconds?\)$", "Перенос ${ammo} из левой укладки корпуса в готовую укладку (${sec_i} сек.)"),
+        (r"^Moving (?<ammo>.+?) from hull front rack to turret ready rack \((?<sec_i>\d+) seconds?\)$", "Перенос ${ammo} из передней укладки корпуса в готовую укладку башни (${sec_i} сек.)"),
+        (r"^Moving (?<ammo>.+?) from rear hull rack to hull wet storage \((?<sec_i>\d+) seconds?\)$", "Перенос ${ammo} из задней укладки корпуса в мокрую укладку корпуса (${sec_i} сек.)"),
     ]
     for pat, rep in splitter_rules:
         lines.append(f"sr:{escape(pat)}={escape(rep)}")
