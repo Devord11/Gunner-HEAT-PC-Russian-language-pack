@@ -241,7 +241,7 @@ A	A
 Vehicle	Техника
 <align="center">DEBUG</align>\n\nFree Cam > F3\nFree Cam Move > WASD ,  Ctrl, Space\nFree Cam Speed > Mouse Wheel\nFree Cam FOV > Left Shift + Mouse Wheel\nReset Free Cam FOV > X\nSmooth Free Cam > Right Mouse Button\nFire in Free Cam > Left Shift + Left Mouse Button\n\nAdjust Time Scale > =,-	<align="center">ОТЛАДКА</align>\n\nСвободная камера > F3\nДвижение камеры > WASD, Ctrl, Space\nСкорость камеры > Колесо мыши\nFOV камеры > Левый Shift + колесо\nСброс FOV камеры > X\nПлавная камера > ПКМ\nОгонь в своб. камере > Лев. Shift + ЛКМ\n\nМасштаб времени > =,-
 Objectives:	Задачи:
-Show player involved only (F6)	Показывать только с участием игрока (F6)
+Show player involved only (F6)	Только с участием игрока (F6)
 Exclude small caliber (F7)	Исключить малый калибр (F7)
 Time Scale: (1x)	Масштаб времени: (1x)
 BLK HOT	ЧЁРН ГОРЯЧ
@@ -273,7 +273,7 @@ NONE	НЕТ
 Exclude medium caliber (F8)	Исключить средний калибр (F8)
 paused	пауза
 GHPC 20261222*	GHPC 20261222*
-Exclude fire support (F10)	Исключить огневую поддержку (F10)
+Exclude fire support (F10)	Без огневой поддержки (F10)
 00 km/h - Gear 1 - 0000 RPM	00 км/ч — 1-я передача — 0000 об/мин
 <align="center">UTILITY</align>\n\nQuick Action Menu > Q\nChange View > C\n\nMap > M\n\nZoom > Mouse Wheel\n\nLet Commander Aim > Space\n\nToggle Mute > '\nScreenshot > F11\n\nEnd Mission / AAR Mode > End\nX-ray Overlay Toggle > O\n\nMove Map > Left Click Drag	<align="center">ПРОЧЕЕ</align>\n\nМеню действий > Q\nСменить вид > C\n\nКарта > M\n\nМасштаб > Колесо мыши\n\nНаведение командира > Space\n\nВыкл. звука > '\nСкриншот > F11\n\nКонец миссии / отчёт > End\nРентгеновское наложение > O\n\nКарта: перетаскивание ЛКМ
 Screenshot taken: C:\Users\SomeUser\My Documents\My Games\GHPC\Screenshots\YYYYMMDDThhmmss.png	Снимок экрана: C:\Users\SomeUser\My Documents\My Games\GHPC\Screenshots\YYYYMMDDThhmmss.png
@@ -336,11 +336,11 @@ Column	Колонна
 2nd Pltn: We're all fucked up. We're combat ineffective	2-й взвод: мы разбиты. Мы небоеспособны.
 Reload or select a new ammunition type	Перезарядите или выберите новый тип боеприпасов.
 125mm Gun 2A46\n3BK18M HEAT-FS-T (0 + 5)\nDirection stabilized\r\nStabilizers on\r\nDelta-D enabled\n1 800 meters\nBREECH EMPTY	125-мм пушка 2А46\n3БК18М КС-Т (0 + 5)\nСтабилизация по направлению\nСтабилизаторы вкл.\n«Дельта-Д» вкл.\n1 800 метров\nЗАТВОР ПУСТ
-- MZ!	- MZ!
+- MZ!	- МЗ!
 125mm Gun 2A46\n3BK18M HEAT-FS-T (0 + 5)\nDirection stabilized\r\nStabilizers on\r\nDelta-D enabled\n1 800 meters\nRELOADING...	125-мм пушка 2А46\n3БК18М КС-Т (0 + 5)\nСтабилизация по направлению\nСтабилизаторы вкл.\n«Дельта-Д» вкл.\n1 800 метров\nПЕРЕЗАГРУЗКА...
 <color=#00FF00FF>2nd Platoon: </color> Spotted <color=#FF832CFF>PC</color>	<color=#00FF00FF>2-й взвод: </color> замечен <color=#FF832CFF>БТР</color>
 125mm Gun 2A46\n3BK18M HEAT-FS-T (1 + 4)\nDirection stabilized\r\nStabilizers on\r\nDelta-D enabled\n1 800 meters	125-мм пушка 2А46\n3БК18М КС-Т (1 + 4)\nСтабилизация по направлению\nСтабилизаторы вкл.\n«Дельта-Д» вкл.\n1 800 метров
-  MZ!	  MZ!
+  MZ!	  МЗ!
 125mm Gun 2A46\n3BK18M HEAT-FS-T (0 + 4)\nDirection stabilized\r\nStabilizers on\r\nDelta-D enabled\n1 800 meters\nRELOADING...	125-мм пушка 2А46\n3БК18М КС-Т (0 + 4)\nСтабилизация по направлению\nСтабилизаторы вкл.\n«Дельта-Д» вкл.\n1 800 метров\nПЕРЕЗАГРУЗКА...
 125mm Gun 2A46\n3BK18M HEAT-FS-T (1 + 3)\nDirection stabilized\r\nStabilizers on\r\nDelta-D enabled\n1 800 meters	125-мм пушка 2А46\n3БК18М КС-Т (1 + 3)\nСтабилизация по направлению\nСтабилизаторы вкл.\n«Дельта-Д» вкл.\n1 800 метров
 125mm Gun 2A46\n3BK18M HEAT-FS-T (0 + 3)\nDirection stabilized\r\nStabilizers on\r\nDelta-D enabled\n1 800 meters\nBREECH EMPTY	125-мм пушка 2А46\n3БК18М КС-Т (0 + 3)\nСтабилизация по направлению\nСтабилизаторы вкл.\n«Дельта-Д» вкл.\n1 800 метров\nЗАТВОР ПУСТ
@@ -736,7 +736,7 @@ BMP-1 (LEADER)	БМП-1 (ЛИДЕР)
 Defend Position Tiger	Оборона позиции «Тигр»
 125mm Gun 2A46-1\n3BM32 APFSDS-T (0 + 16)\nDirection stabilized\r\nStabilizers on\r\nDelta-D enabled\n0 meters\nBREECH EMPTY	125-мм пушка 2А46-1\n3БМ32 БОПС-Т (0 + 16)\nСтабилизация по направлению\nСтабилизаторы вкл.\n«Дельта-Д» вкл.\n0 метров\nЗАТВОР ПУСТ
 Left track destroyed\n	Разрушена левая гусеница\n
-- MZ	- MZ
+- MZ	- МЗ
 125mm Gun 2A46-1\n3BM32 APFSDS-T (0 + 16)\nDirection stabilized\r\nStabilizers on\r\nDelta-D enabled\n0 meters\nRELOADING...	125-мм пушка 2А46-1\n3БМ32 БОПС-Т (0 + 16)\nСтабилизация по направлению\nСтабилизаторы вкл.\n«Дельта-Д» вкл.\n0 метров\nПЕРЕЗАГРУЗКА...
 125mm Gun 2A46-1\n3BM32 APFSDS-T (1 + 15)\nDirection stabilized\r\nStabilizers on\r\nDelta-D enabled\n0 meters	125-мм пушка 2А46-1\n3БМ32 БОПС-Т (1 + 15)\nСтабилизация по направлению\nСтабилизаторы вкл.\n«Дельта-Д» вкл.\n0 метров
 Time Scale: (0,5x)	Масштаб времени: (0,5x)
@@ -753,8 +753,8 @@ Time Scale: (0,5x)	Масштаб времени: (0,5x)
 Right track destroyed\nLeft track destroyed\n	Разрушена правая гусеница\nРазрушена левая гусеница\n
 7.62mm Machine Gun PKT\n7.62x54R belt (250 + 1750)\nDirection stabilized\r\nStabilizers off\r\nDelta-D enabled\n0 meters	7,62-мм пулемёт ПКТ\nлента 7,62x54R (250 + 1750)\nСтабилизация по направлению\nСтабилизаторы выкл.\n«Дельта-Д» вкл.\n0 метров
 125mm Gun 2A46-1\n3BM32 APFSDS-T (0 + 13)\nDirection stabilized\r\nStabilizers on\r\nDelta-D enabled\n0 meters\nBREECH EMPTY	125-мм пушка 2А46-1\n3БМ32 БОПС-Т (0 + 13)\nСтабилизация по направлению\nСтабилизаторы вкл.\n«Дельта-Д» вкл.\n0 метров\nЗАТВОР ПУСТ
-- Over!	- Приём!
-  MZ	  MZ
+- Over!	- Перелёт!
+  MZ	  МЗ
 125mm Gun 2A46-1\n3BM32 APFSDS-T (0 + 13)\nDirection stabilized\r\nStabilizers on\r\nDelta-D enabled\n0 meters\nRELOADING...	125-мм пушка 2А46-1\n3БМ32 БОПС-Т (0 + 13)\nСтабилизация по направлению\nСтабилизаторы вкл.\n«Дельта-Д» вкл.\n0 метров\nПЕРЕЗАГРУЗКА...
 125mm Gun 2A46-1\n3BM32 APFSDS-T (0 + 12)\nDirection stabilized\r\nStabilizers on\r\nDelta-D enabled\n0 meters\nBREECH EMPTY	125-мм пушка 2А46-1\n3БМ32 БОПС-Т (0 + 12)\nСтабилизация по направлению\nСтабилизаторы вкл.\n«Дельта-Д» вкл.\n0 метров\nЗАТВОР ПУСТ
 - Short!	- Недолёт!

@@ -127,6 +127,137 @@ def voice_patterns(s: str):
     return None
 
 
+# --- Нормализация оружейных, патронных и целевых строк в готовых переводах ---
+EQUIP_RULES = [
+    (r"^Coaxial gun (.+)$", r"Спаренный пулемёт \1"),
+    (r"^\.50 caliber machine gun (.+)$", r"12,7-мм пулемёт \1"),
+    (r"^12\.7mm [Mm]achine [Gg]un (.+)$", r"12,7-мм пулемёт \1"),
+    (r"^7\.62mm [Mm]achine [Gg]un (.+)$", r"7,62-мм пулемёт \1"),
+    (r"^14\.5mm machine gun (.+)$", r"14,5-мм пулемёт \1"),
+    (r"^(\d+)mm Gun (.+)$", r"\1-мм пушка \2"),
+    (r"^(\d+)mm gun (.+)$", r"\1-мм пушка \2"),
+    (r"^(\d+)mm cannon (.+)$", r"\1-мм пушка \2"),
+    (r"^(\d+)mm machine gun (.+)$", r"\1-мм пулемёт \2"),
+    (r"^(\d+)mm AP Round$", r"\1-мм бронебойный снаряд"),
+    (r"^(\d+)mm HEAT Round$", r"\1-мм кумулятивный снаряд"),
+    (r"^(\d+)mm HE shell$", r"\1-мм осколочно-фугасный снаряд"),
+    (r"^7\.62x51mm ball \((.+)\)$", r"7,62×51-мм патрон (\1)"),
+    (r"^7\.62x51mm ball$", r"7,62×51-мм патрон"),
+    (r"^7\.62x51mm Ball (.+)$", r"7,62×51-мм патрон \1"),
+    (r"^7\.62x51mm Tracer (.+)$", r"7,62×51-мм трассирующий \1"),
+    (r"^7\.62x54mm Ball$", r"7,62-мм патрон"),
+    (r"^7\.62x54mm Tracer$", r"7,62-мм трассирующий"),
+    (r"^12\.7mm tracer$", r"12,7-мм трассирующий"),
+    (r"^M2HB belt \((.+)\)$", r"лента M2HB (\1)"),
+    (r"^M2HB belt$", r"лента M2HB"),
+    (r"^12\.7mm \((.+)\)$", r"12,7-мм (\1)"),
+    (r"^Launcher (.+)$", r"Пусковая установка \1"),
+    (r"^(.+) launcher$", r"Пусковая установка \1"),
+    (r"^Hold to fire: (.+)s$", r"Удерживать для стрельбы: \1 с"),
+    (r"^(?:Удерживать огонь|Удержание огня|Удерживать для стрельбы|Удержание для стрельбы): (.+)$",
+     r"Удерживать для стрельбы: \1"),
+    (r"^Time Scale: \((.+)\)$", r"Масштаб времени: (\1)"),
+]
+
+TARGET_CODE_LETTERS = str.maketrans({"Л": "L", "л": "L", "М": "M", "м": "M", "Н": "H", "н": "H"})
+
+
+def localize_line(line: str) -> str:
+    if not line:
+        return line
+    for pref in ("Боеприпас: ", "Далее: "):
+        if line.startswith(pref):
+            return pref + localize_line(line[len(pref):])
+    for pat, rep in EQUIP_RULES:
+        new = re.sub(pat, rep, line)
+        if new != line:
+            line = new
+            break
+    m = re.fullmatch(r"(?:Цель|Мишень)\s+([A-Za-zА-Яа-я]{1,3}-\d+)", line)
+    if m:
+        return "Цель " + m.group(1).translate(TARGET_CODE_LETTERS)
+    m = re.fullmatch(r"([A-Za-zА-Яа-я]{1,3}-\d+)\s+(?:Цель|Мишень)", line)
+    if m:
+        return "Цель " + m.group(1).translate(TARGET_CODE_LETTERS)
+    m = re.fullmatch(r"Пробитая\s+(?:цель|мишень)\s+([A-Za-zА-Яа-я]{1,3}-\d+)", line)
+    if m:
+        return "Пробитая цель " + m.group(1).translate(TARGET_CODE_LETTERS)
+    return line
+
+
+def localize_text(text: str) -> str:
+    parts = re.split(r"(\r\n|\n|\r)", text)
+    return "".join(p if p in ("\r\n", "\n", "\r") else localize_line(p) for p in parts)
+
+
+# --- Динамические переносы боеприпасов между укладками ---
+RACK_FROM = {
+    "semi-ready rack": "второй очереди",
+    "ready rack": "готовой укладки",
+    "left hull rack": "левой укладки корпуса",
+    "right hull rack": "правой укладки корпуса",
+    "rear hull rack": "задней укладки корпуса",
+    "hull spare rack": "запасной укладки корпуса",
+    "floor spare rack": "напольной запасной укладки",
+    "floor upright rack": "напольной вертикальной укладки",
+    "hull front rack": "передней укладки корпуса",
+    "turret ready rack": "готовой укладки башни",
+    "turret spares": "укладки ЗИП башни",
+    "hull wet storage": "мокрой укладки корпуса",
+    "wet rack storage": "мокрой укладки",
+    "ammo carousel": "карусели боеукладки",
+}
+RACK_TO = {
+    "semi-ready rack": "вторую очередь",
+    "ready rack": "готовую укладку",
+    "left hull rack": "левую укладку корпуса",
+    "right hull rack": "правую укладку корпуса",
+    "rear hull rack": "заднюю укладку корпуса",
+    "hull spare rack": "запасную укладку корпуса",
+    "floor spare rack": "напольную запасную укладку",
+    "floor upright rack": "напольную вертикальную укладку",
+    "hull front rack": "переднюю укладку корпуса",
+    "turret ready rack": "готовую укладку башни",
+    "turret spares": "укладку ЗИП башни",
+    "hull wet storage": "мокрую укладку корпуса",
+    "wet rack storage": "мокрую укладку",
+    "ammo carousel": "карусель боеукладки",
+}
+RACK_PAIRS = [
+    ("semi-ready rack", "ready rack"),
+    ("left hull rack", "ready rack"),
+    ("right hull rack", "ready rack"),
+    ("left hull rack", "right hull rack"),
+    ("rear hull rack", "left hull rack"),
+    ("rear hull rack", "right hull rack"),
+    ("rear hull rack", "hull wet storage"),
+    ("left hull rack", "hull wet storage"),
+    ("right hull rack", "hull wet storage"),
+    ("hull front rack", "turret ready rack"),
+    ("wet rack storage", "ammo carousel"),
+    ("hull spare rack", "ready rack"),
+    ("floor spare rack", "ready rack"),
+    ("floor upright rack", "ready rack"),
+    ("right hull rack", "floor upright rack"),
+    ("turret spares", "rear hull rack"),
+    ("turret spares", "hull wet storage"),
+]
+RACK_PAIR_PHRASES = {
+    ("semi-ready rack", "ready rack"): ("второй очереди", "первую"),
+}
+
+
+def moving_splitter_rules():
+    rules = []
+    for src, dst in RACK_PAIRS:
+        frm, to = RACK_PAIR_PHRASES.get((src, dst), (RACK_FROM[src], RACK_TO[dst]))
+        base = rf"Moving (?<ammo>.+?) from {src} to {dst} \((?<sec_i>\d+) seconds?\)"
+        rules.append((f"^{base}$", f"Перенос ${{ammo}} из {frm} в {to} (${{sec_i}} сек.)"))
+        rules.append((f"^\\[Finishing\\] {base}$", f"[Завершение] Перенос ${{ammo}} из {frm} в {to} (${{sec_i}} сек.)"))
+        rules.append((f"^\\[Canceling\\] {base}$", f"[Отмена] Перенос ${{ammo}} из {frm} в {to} (${{sec_i}} сек.)"))
+    return rules
+
+
 def escape(s: str) -> str:
     # XUnity: '=' экранируется как '\=', CR и LF — как '\r' и '\n'.
     # CR сохраняем отдельно: HUD-шаблоны игры используют CRLF, и ключ должен совпасть точь-в-точь.
@@ -144,7 +275,7 @@ def load_tsv(path: Path):
         en, ru = raw.split("\t", 1)
         # в TSV переносы строк и CR записываются как \n и \r
         en = en.replace("\\r", "\r").replace("\\n", "\n")
-        ru = ru.replace("\\r", "\r").replace("\\n", "\n")
+        ru = localize_text(ru.replace("\\r", "\r").replace("\\n", "\n"))
         pairs.append((en, ru))
     return pairs
 
@@ -284,6 +415,34 @@ def main():
         (r"^Engine damaged \((\d+)%\)$", "Двигатель повреждён ($1%)"),
         (r"^Transmission damaged \((\d+)%\)$", "Трансмиссия повреждена ($1%)"),
         (r"^(\d+)kmh$", "$1 км/ч"),
+        # Орудия, пулемёты, калибры и патронные строки HUD (для будущих комбинаций)
+        (r"^Coaxial gun (.+)$", "Спаренный пулемёт $1"),
+        (r"^\.50 caliber machine gun (.+)$", "12,7-мм пулемёт $1"),
+        (r"^(\d+)mm Gun (.+)$", "$1-мм пушка $2"),
+        (r"^(\d+)mm gun (.+)$", "$1-мм пушка $2"),
+        (r"^(\d+)mm cannon (.+)$", "$1-мм пушка $2"),
+        (r"^(\d+)mm machine gun (.+)$", "$1-мм пулемёт $2"),
+        (r"^7\.62mm [Mm]achine [Gg]un (.+)$", "7,62-мм пулемёт $1"),
+        (r"^12\.7mm [Mm]achine [Gg]un (.+)$", "12,7-мм пулемёт $1"),
+        (r"^(\d+)mm AP Round$", "$1-мм бронебойный снаряд"),
+        (r"^(\d+)mm HEAT Round$", "$1-мм кумулятивный снаряд"),
+        (r"^(\d+)mm HE shell$", "$1-мм осколочно-фугасный снаряд"),
+        (r"^7\.62x51mm ball \((.+)\)$", "7,62×51-мм патрон ($1)"),
+        (r"^7\.62x51mm ball$", "7,62×51-мм патрон"),
+        (r"^7\.62x51mm Ball (.+)$", "7,62×51-мм патрон $1"),
+        (r"^7\.62x51mm Tracer (.+)$", "7,62×51-мм трассирующий $1"),
+        (r"^M2HB belt \((.+)\)$", "лента M2HB ($1)"),
+        (r"^M2HB belt$", "лента M2HB"),
+        (r"^12\.7mm \((.+)\)$", "12,7-мм ($1)"),
+        (r"^Launcher (.+)$", "Пусковая установка $1"),
+        (r"^(.+) launcher$", "Пусковая установка $1"),
+        (r"^9P135M launcher$", "Пусковая установка 9П135М"),
+        (r"^Launcher 9P56M$", "Пусковая установка 9П56М"),
+        (r"^9K113$", "9К113"),
+        (r"^Time Scale: \((.+)\)$", "Масштаб времени: ($1)"),
+        (r"^Hold to fire: (.+)s$", "Удерживать для стрельбы: $1 с"),
+        (r"^([A-Z]{1,3}-\d+) Target$", "Цель $1"),
+        (r"^Penetrated ([A-Z]{1,3}-\d+) Target$", "Пробитая цель $1"),
     ]
     for pat, rep in regex_rules:
         lines.append(f"r:{escape(pat)}={escape(rep)}")
@@ -300,11 +459,7 @@ def main():
         (r"^Target: (?<name>.+)$", "Цель: ${name}"),
         (r"^Ammo: (?<name>.+)$", "Боеприпас: ${name}"),
         (r"^Next: (?<name>.+)$", "Далее: ${name}"),
-        (r"^Moving (?<ammo>.+?) from wet rack storage to ammo carousel \((?<sec_i>\d+) seconds?\)$", "Перенос ${ammo} из мокрой укладки в карусель боеукладки (${sec_i} сек.)"),
-        (r"^\[Finishing\] Moving (?<ammo>.+?) from wet rack storage to ammo carousel \((?<sec_i>\d+) seconds?\)$", "[Завершение] Перенос ${ammo} из мокрой укладки в карусель боеукладки (${sec_i} сек.)"),
-        (r"^Moving (?<ammo>.+?) from left hull rack to ready rack \((?<sec_i>\d+) seconds?\)$", "Перенос ${ammo} из левой укладки корпуса в готовую укладку (${sec_i} сек.)"),
-        (r"^Moving (?<ammo>.+?) from hull front rack to turret ready rack \((?<sec_i>\d+) seconds?\)$", "Перенос ${ammo} из передней укладки корпуса в готовую укладку башни (${sec_i} сек.)"),
-        (r"^Moving (?<ammo>.+?) from rear hull rack to hull wet storage \((?<sec_i>\d+) seconds?\)$", "Перенос ${ammo} из задней укладки корпуса в мокрую укладку корпуса (${sec_i} сек.)"),
+        *moving_splitter_rules(),
     ]
     for pat, rep in splitter_rules:
         lines.append(f"sr:{escape(pat)}={escape(rep)}")
